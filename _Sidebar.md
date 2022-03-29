@@ -1,5 +1,5 @@
-## Bubbled.FRONT <img src="frontend/public/images/bubbled.png">
-- [팀원]
+## <img src="https://github.com/social-bookmark-9/frontend/blob/main/public/images/bubbled.png"> Bubbled.FRONT 
+- [팀원소개](https://github.com/social-bookmark-9/frontend/wiki/%EB%B2%84%EB%B8%94%EB%93%9C-%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
 
 ## 🚀 Project
 - [기획서]()
